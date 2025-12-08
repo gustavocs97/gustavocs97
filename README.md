@@ -4,77 +4,53 @@
   </a>
 </div>
 
-
-
 <h3 align="center">A passionate Digital Marketeer from Brazil, living in Portugal.</h3>
 
-<div align="left" style="display: flex; align-items: center;">
-  <a style="margin-right: 10px;">
+<div align="center">
+  <a href="https://github.com/gustavocs97">
     <img src="https://komarev.com/ghpvc/?username=gustavocs97&label=Profile%20views&color=0e75b6&style=flat" alt="gustavocs97" />
   </a>
   <a href="https://codepen.io/gustavocs97/">
-    <img src="https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" />
+    <img src="https://img.shields.io/badge/Codepen-000000?style=flat&logo=codepen&logoColor=white" alt="CodePen" />
   </a>
 </div>
 
-
-<div align="left">
-  <a href="https://tuamarca.com">
-    <img src="https://badges.pufler.dev/years/gustavocs97" alt="Years Badge" style="display: inline-block; margin-right: 10px;" />
-  </a>
-  <a href="https://tuamarca.com">
-    <img src="https://badges.pufler.dev/repos/gustavocs97" alt="Repos Badge" style="display: inline-block; margin-right: 10px;" />
-  </a>
-  <a href="https://tuamarca.com">
-    <img src="https://badges.pufler.dev/gists/gustavocs97" alt="Gists Badge" style="display: inline-block;" />
-  </a>
-
+<div align="center">
+  <img src="https://badges.pufler.dev/years/gustavocs97" alt="Years Badge" height="20" />
+  <img src="https://badges.pufler.dev/repos/gustavocs97" alt="Repos Badge" height="20" />
+  <img src="https://badges.pufler.dev/gists/gustavocs97" alt="Gists Badge" height="20" />
 </div>
 
+<br/>
 
 - 🙋‍♂️ Marketer with a passion for growth.
-
 - 💰 Sales & revenue and administration management.
-
 - 🎯 Specialized in digital & traditional marketing.
-
 - 👨‍💻 Website design and e-commerce.
-
-- ⚡ Fun fact [My mother was surprised when she returned from work and found out that I had installed Linux on pc of home(did´t know backup terms)]
-
-- 🌱 I’m currently learning new ways to build solutions **that uses automation mainly**
-
+- ⚡ Fun fact: My mother was surprised when she returned from work and found out that I had installed Linux on the home PC (didn't know backup terms!)
+- 🌱 I’m currently learning new ways to build solutions **that use automation mainly**.
 - 📫 How to reach me? [gustavo@tuamarca.com](mailto:gustavo@tuamarca.com)
 
 <h3 align="left">Connect with me:</h3>
-<div align="center">
-<a href="https://github.com/gustavocs97" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/gustavoccsilva" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.facebook.com/gustavoccsilva" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/gus.tavocs" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>  
+<div align="left">
+  <a href="https://github.com/gustavocs97" target="_blank">
+    <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="github" />
+  </a>
+  <a href="https://linkedin.com/in/gustavoccsilva" target="_blank">
+    <img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
+  </a>
+  <a href="https://www.facebook.com/gustavoccsilva" target="_blank">
+    <img src="https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white" alt="facebook" />
+  </a>
+  <a href="https://instagram.com/gus.tavocs" target="_blank">
+    <img src="https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" />
+  </a>  
 </div>  
-  
 
 <br/>  
 
-
-
-
-  <!-- Sistemas-section -->
-
-<div class="Sistemas-section">
-  <h2>Sistemas</h2>
-  
-  <p align="left">
-
+<h2>💻 Sistemas</h2>
+<p align="left">
   <a href="https://www.apple.com/macos">
     <img src="https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=macos&logoColor=F0F0F0" alt="macOS" />
   </a>
@@ -84,11 +60,7 @@
   <a href="https://www.microsoft.com/windows/windows-11">
     <img src="https://img.shields.io/badge/Windows%2011-%230079d5.svg?style=for-the-badge&logo=Windows%2011&logoColor=white" alt="Windows 11" />
   </a>
-
-    
-  </p>
-</div>
-
+</p>
 
 <p align="center">
     <a href="https://github.com/piyushsuthar/github-readme-quotes">
@@ -96,224 +68,219 @@
     </a>
 </p>
 
+<h2>🛠 Linguagens Base</h2>
+<p align="left">
+  <a href="https://www.w3.org/html/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.w3schools.com/css/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.typescriptlang.org/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.python.org" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.php.net" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" height="40" style="margin-right: 10px;"/>
+  </a>
+</p>
+
+<h2>⚛️ Frameworks & Bibliotecas Frontend</h2>
+<p align="left">
+  <a href="https://reactjs.org/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://reactnative.dev/" target="_blank">
+    <img src="https://reactnative.dev/img/header_logo.svg" alt="React Native" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://nextjs.org/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="NextJS" height="40" style="margin-right: 10px;"/>
+  </a>
+</p>
+
+<h2>⚙️ Backend & Frameworks</h2>
+<p align="left">
+  <a href="https://nodejs.org/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="NodeJS" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://expressjs.com" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/expressjs/expressjs-ar21~bgwhite.svg" alt="Express" height="40" style="margin-right: 10px;"/>
+  </a>
+</p>
+
+<h2>🗄️ Bancos de Dados & Cache</h2>
+<p align="left">
+  <a href="https://www.postgresql.org" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.mysql.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.mongodb.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.sqlite.org/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://redis.io" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.rabbitmq.com" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="RabbitMQ" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://supabase.io/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" height="40" style="margin-right: 10px;"/>
+  </a>
+</p>
+
+<h2>☁️ DevOps & Infraestrutura</h2>
+<p align="left">
+  <a href="https://www.docker.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://traefik.io/traefik/" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/traefikio/traefikio-ar21~bgwhite.svg" alt="traefik" height="40" style="margin-right: 10px;"/>
+  </a>  
+  <a href="https://www.nginx.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.linux.org/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.cloudflare.com" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/cloudflare/cloudflare-icon.svg" alt="Cloudflare" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.ovh.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/9b0d385fd378b4e99f567b906fe914d676279209/svg/ovh.svg" alt="OVH" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.proxmox.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/proxmox/proxmox-original-wordmark.svg" alt="Proxmox" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.wireguard.com/" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/wireguard/wireguard-icon.svg" alt="Wireguard" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://httpd.apache.org/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original.svg" alt="Apache" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://nextcloud.com/" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Nextcloud_Logo.svg" alt="Nextcloud" height="40" style="margin-right: 10px;"/>
+  </a>
+</p>
+
+<h2>🤖 Ferramentas de Automação & Testes</h2>
+<p align="left">
+  <a href="https://www.postman.com" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://github.com/puppeteer/puppeteer" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/pptrdev/pptrdev-official.svg" alt="Puppeteer" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.selenium.dev" class="tech-item" title="Selenium">
+    <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/>
+  </a>  
+  <a href="https://scrapy.org/" target="_blank">
+    <img src="https://hexmos.com/freedevtools/svg_icons/erlang/scrapy.svg" alt="Scrapy" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.apachefriends.org/" target="_blank">
+    <img src="https://vectorwiki.com/images/Fzp3b__xampp.svg" alt="XAMPP" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.npmjs.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-original-wordmark.svg" alt="NPM" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://gradle.org/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original.svg" alt="Gradle" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://code.visualstudio.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.google.com/chrome" target="_blank">
+    <img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/refs/heads/main/svg/chrome-dev.svg" alt="Chrome" height="40" style="margin-right: 10px;"/>
+  </a>
+</p>
+
+<h2>🔗 APIs & Integrações</h2>
+<p align="left">
+  <a href="https://fastapi.tiangolo.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.openapis.org/" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/openapis/openapis-icon.svg" alt="OpenAPI" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://swagger.io/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg" alt="Swagger" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.twilio.com/" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/twilio/twilio-icon.svg" alt="Twilio" height="40" style="margin-right: 10px;"/>
+  </a>
+</p>
+
+<h2>🧠 IA, Data Science & Machine Learning</h2>
+<p align="left">
+  <a href="https://developer.nvidia.com/cuda-zone">
+    <img src="https://raw.githubusercontent.com/valohai/ml-logos/refs/heads/master/cuda.svg" alt="Cuda" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.openai.com/" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="ChatGPT" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.metabase.com/" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/metabase/metabase-ar21~bgwhite.svg" alt="Metabase" height="40" style="margin-right: 10px;"/>
+  </a>    
+</p>
+
+<h2>🎨 Design, UX & Conteúdo</h2>
+<p align="left">
+  <a href="https://www.figma.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="Illustrator" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.adobe.com/in/products/xd.html" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/xd/xd-plain.svg" alt="Adobe XD" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.canva.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/canva/canva-original.svg" alt="Canva" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.sketchup.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/refs/heads/main/icons/Sketchup-Light.svg" alt="SketchUp" height="40" style="margin-right: 10px;"/>
+  </a>
+</p>
+
+<h2>🌐 Web, CMS & E-commerce</h2>
+<p align="left">
+  <a href="https://wordpress.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-plain.svg" alt="WordPress" height="40" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://woocommerce.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/woocommerce/woocommerce-original.svg" alt="WooCommerce" height="40" style="margin-right: 10px;"/>
+  </a>
+</p>
+
+
+
+
+<h2>📢 Advertising ADS</h2>
+<p align="left">
+  <a href="https://about.fb.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white" alt="Meta" height="30" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://ads.google.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=GoogleAds&logoColor=white" alt="Google Ads" height="30" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://adsense.google.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Adsense-FBBC04?style=for-the-badge&logo=GoogleAdsense&logoColor=white" alt="Google AdSense" height="30" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://analytics.google.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Analytics-E37400?style=for-the-badge&logo=GoogleAnalytics&logoColor=white" alt="Google Analytics" height="30" style="margin-right: 10px;"/>
+  </a>  
+</p>
 
 
 
 
 
-<div class="container">
-  <!-- Linguagens Base -->
-  <div class="tech-section">
-    <h2>Linguagens Base</h2>
-    <div class="tech-grid">
-      <a href="https://www.w3.org/html/" class="tech-item" title="HTML5">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-      </a>
-      <a href="https://www.w3schools.com/css/" class="tech-item" title="CSS3">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-      </a>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" class="tech-item" title="JavaScript">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-      </a>
-      <a href="https://www.typescriptlang.org/" class="tech-item" title="TypeScript">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-      </a>
-      <a href="https://www.python.org" class="tech-item" title="Python">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-      </a>
-      <a href="https://www.php.net" class="tech-item" title="PHP">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-      </a>
-    </div>
-  </div>
-
-  <!-- Frameworks & Bibliotecas Frontend -->
-  <div class="tech-section">
-    <h2>Frameworks & Bibliotecas Frontend</h2>
-    <div class="tech-grid">
-      <a href="https://reactjs.org/" class="tech-item" title="React">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-      </a>
-      <a href="https://reactnative.dev/" class="tech-item" title="React Native">
-        <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/>
-      </a>
-      <a href="https://nextjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nextjs.png" alt="NextJS" height="40" /></a>  
-    </div>
-  </div>
-
-  <!-- Backend & Frameworks -->
-  <div class="tech-section">
-    <h2>Backend & Frameworks</h2>
-    <div class="tech-grid">
-      <a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="40" /></a>  
-      <a href="https://expressjs.com" class="tech-item" title="Express.js">
-        <img src="https://raw.githubusercontent.com/openjs-foundation/artwork/ac43961d1157f973c54f210cf5e0c9c45e3d3f10/projects/express/express-hex-sticker.svg" alt="express" width="40" height="40"/>
-      </a>
-    </div>
-  </div>
-
-  <!-- Bancos de Dados & Cache -->
-  <div class="tech-section">
-    <h2>Bancos de Dados & Cache</h2>
-    <div class="tech-grid">
-      <a href="https://www.postgresql.org" class="tech-item" title="PostgreSQL">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-      </a>
-      <a href="https://www.mysql.com/" class="tech-item" title="MySQL">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-      </a>
-      <a href="https://www.mongodb.com/" class="tech-item" title="MongoDB">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-      </a>
-      <a href="https://www.sqlite.org/" class="tech-item" title="SQLite">
-        <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/>
-      </a>
-      <a href="https://redis.io" class="tech-item" title="Redis">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/>
-      </a>
-      <a href="https://www.rabbitmq.com">
-        <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="RabbitMQ" width="40" height="40"/>
-      </a>
-      <a href="https://supabase.io/">
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-      </a>      
-    </div>
-  </div>
-
-  <!-- DevOps & Infraestrutura -->
-  <div class="tech-section">
-    <h2>DevOps & Infraestrutura</h2>
-    <div class="tech-grid">
-      <a href="https://www.docker.com/">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/>
-      </a>
-      <a href="https://www.nginx.com">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" width="40" height="40"/>
-      </a>
-      <a href="https://www.linux.org/">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-      </a>
-      <a href="https://www.cloudflare.com">
-        <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white" alt="Cloudflare" />
-      </a>
-      <a href="https://www.ovh.com">
-        <img src="https://img.shields.io/badge/ovh-%23123F6D.svg?style=for-the-badge&logo=ovh&logoColor=%23123F6D" alt="OVH" />
-      </a>
-      <a href="https://www.proxmox.com">
-        <img src="https://img.shields.io/badge/proxmox-proxmox?style=for-the-badge&logo=proxmox&logoColor=%23E57000&labelColor=%232b2a33&color=%232b2a33" alt="Proxmox" />
-      </a>
-      <a href="https://www.wireguard.com/">
-        <img src="https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white" alt="Wireguard" />
-      </a>
-      <a href="https://httpd.apache.org/">
-        <img src="https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
-      </a>
-      <a href="https://nextcloud.com/">
-        <img src="https://img.shields.io/badge/Next%20Cloud-0B94DE?style=for-the-badge&logo=nextcloud&logoColor=white" alt="Nextcloud" />
-      </a>
-    </div>
-  </div>
-
-  <!-- Ferramentas de Automação & Testes -->
-  <div class="tech-section">
-    <h2>Ferramentas de Automação & Testes</h2>
-    <div class="tech-grid">
-      <a href="https://www.postman.com" class="tech-item" title="Postman">
-        <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-      </a>
-      <a href="https://github.com/puppeteer/puppeteer" class="tech-item" title="Puppeteer">
-        <img src="https://www.vectorlogo.zone/logos/pptrdev/pptrdev-official.svg" alt="puppeteer" width="40" height="40"/>
-      </a>
-      <a href="https://www.selenium.dev" class="tech-item" title="Selenium">
-        <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/>
-      </a>
-      <a href="https://scrapy.org/">
-        <img src="https://img.shields.io/badge/scrapy-%2360a839.svg?style=for-the-badge&logo=scrapy&logoColor=d1d2d3" alt="Scrapy" />
-      </a>      
-      <a href="https://www.apachefriends.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/xampp.png" alt="XAMPP" height="40" /></a>
-      <a href="https://www.npmjs.com/">
-        <img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white" alt="NPM" />
-      </a>
-      <a href="https://gradle.org/">
-        <img src="https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white" alt="Gradle" />
-      </a>
-      <a href="https://code.visualstudio.com">
-        <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-      </a>
-      <a href="https://www.google.com/chrome">
-        <img src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white" alt="Google Chrome" />
-      </a>      
-    </div>
-  </div>
-
-
-
-  <!-- APIs & integrações -->
-  <div class="tech-section">
-    <h2>APIs & integrações</h2>
-    <div class="tech-grid">
-      <a href="https://fastapi.tiangolo.com/">
-        <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" alt="FastAPI" />
-      </a>
-      <a href="https://www.openapis.org/">
-        <img src="https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI Initiative" />
-      </a>
-      <a href="https://swagger.io/">
-        <img src="https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white" alt="Swagger" />
-      </a>
-      <a href="https://www.twilio.com/">
-        <img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white" alt="Twilio" />
-      </a> 
-    </div>
-  </div>
-
-  <!-- Data Science & Machine Learning -->
-  <div class="tech-section">
-    <h2>IA, Data Science & Machine Learning</h2>
-    <div class="tech-grid">
-      <a href="https://developer.nvidia.com/cuda-zone">
-        <img src="https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green" alt="CUDA" />
-      </a>
-      <a href="https://openai.com/">
-        <img src="https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-      </a>
-    </div>
-  </div>
-
-  <!-- Design & Prototipagem -->
-  <div class="tech-section">
-    <h2>Design, UX & Conteúdo</h2>
-    <div class="tech-grid">
-      <a href="https://www.figma.com/">
-        <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40"/>
-      </a>
-      <a href="https://www.adobe.com/in/products/illustrator.html">
-        <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="Adobe Illustrator" width="40" height="40"/>
-      </a>
-      <a href="https://www.adobe.com/in/products/xd.html">
-        <img src="https://profilinator.rishav.dev/skills-assets/adobexd.png" alt="Adobe XD" width="40" height="40" />
-      </a>
-      <a href="https://www.canva.com/">
-        <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva" />
-      </a>
-      <a href="https://www.sketchup.com/">
-        <img src="https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white" alt="SketchUp" />
-      </a>
-      <a href="https://about.fb.com/">
-        <img src="https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white" alt="Meta" />
-      </a>
-      <a href="https://about.google/">
-        <img src="https://img.shields.io/badge/google-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google" />
-      </a>
-    </div>
-  </div>
-
-  <!-- web -->
-  <div class="tech-section">
-    <h2>Web, CMS & E-commerce</h2>
-    <div class="tech-grid">
-          <a href="https://wordpress.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/wordpress.png" alt="WordPress" height="40" /></a>  
-          <a href="https://woocommerce.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/woocommerce.png" alt="WooCommerce" height="40" /></a>
-    </div>
-  </div>
-</div>
